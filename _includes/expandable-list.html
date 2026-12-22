@@ -1,0 +1,15 @@
+{% assign preview_size = 5 %}
+{% for item in include.items limit:preview_size %}
+  {% include {{ include.row }} item=item %}
+{% endfor %}
+{% if include.items.size > preview_size %}
+  <details class="more-entries">
+    <summary>
+      <span class="expand-label">Show all {{ include.items.size }} {{ include.label }} ↓</span>
+      <span class="collapse-label">Show fewer {{ include.label }} ↑</span>
+    </summary>
+    {% for item in include.items offset:preview_size %}
+      {% include {{ include.row }} item=item %}
+    {% endfor %}
+  </details>
+{% endif %}

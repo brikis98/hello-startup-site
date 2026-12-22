@@ -1,0 +1,11 @@
+{% assign course = include.item %}
+<div class="book-entry">
+  <img src="/images/courses/{{ course.logo }}" alt="" loading="lazy">
+  <div>
+    <h3>{{ course.university | escape }}</h3>
+    {{ course.course | escape }}
+  </div>
+  <a class="tracked" data-trk="syllabus-{{ course.university | slugify }}"
+     href="{{ course.url | escape }}" target="_blank" rel="noopener"
+     aria-label="{{ course.link | default: 'View syllabus' }} for {{ course.course | escape }} at {{ course.university | escape }}">{{ course.link | default: 'View syllabus' }} ↗</a>
+</div>

@@ -18,10 +18,12 @@ Status
 Running the website
 ==================
 
-1. Install [grunt.js](http://gruntjs.com/)
-2. Install [jekyll](http://jekyllrb.com/)
-3. `npm start`
-4. http://localhost:4000
+1. Use Ruby 3.3.8 and install Bundler with `gem install bundler -v 2.6.9`.
+2. Run `bundle install`.
+3. Run `bundle exec jekyll serve` and open http://localhost:4000.
+
+To rebuild the bundled CSS and JavaScript while developing, install
+[Grunt](https://gruntjs.com/) and use `npm start` instead of the Jekyll server.
 
 The `grunt` command runs `grunt watch`, which will watch for changes in the
 background and recompile everything as necessary. Jekyll is a bit slow, so it

@@ -1,11 +1,6 @@
 <div class="container">
-  <div class="row">
-    <div class="col-md-12 news-items">
-      <h2>Reviews</h2>
-      <h3>Here is what people are saying about <em>Hello, Startup</em>:</h3>
-      {% include render-news.html news=site.data.news.reviews %}
-    </div>
-  </div>
+  <h2>Reviews of the Book</h2>
+  {% include expandable-list.html items=site.data.news.reviews label="reviews" row="review.html" %}
   <div class="learn-more">
     <div class="row">
       <div class="col-lg-4 col-lg-offset-4">

@@ -1,0 +1,17 @@
+- university: Tallinn University of Technology
+  course: Software Development Team Project
+  logo: taltech.svg
+  link: View lecture
+  url: https://courses.cs.taltech.ee/w/images/f/f5/ITI8740_25_04_MVP.pdf#page=5
+
+- university: King Saud University
+  course: IT Entrepreneurship & Innovation
+  logo: ksu.png
+  link: View syllabus
+  url: https://cs.ksu.edu.sa/sites/ccis.ksu.edu.sa/files/users/user410/BSIT-Plan-Arabic%202026.pdf#page=39
+
+- university: Harbour.Space
+  course: Tech Startup Foundations
+  logo: harbour.svg
+  link: View course
+  url: https://harbour.space/high-tech-entrepreneurship/courses/tech-startup-foundations-dmitry-skorinko-and-tair-assimov-86

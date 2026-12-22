@@ -6,8 +6,14 @@ nav:
   - name: "Book"
     title: "About the book"
     url: "#whats-in-the-book"
+  - name: "Praise"
+    title: "Praise for the book"
+    url: "#praise"
+  - name: "Courses"
+    title: "University courses that use the book"
+    url: "#courses"
   - name: "Reviews"
-    title: "What people are saying"
+    title: "Reviews of the book"
     url: "#reviews"
   - name: "Author"
     title: "About the author"
@@ -28,6 +34,15 @@ nav:
 </header>
 <section id="whats-in-the-book">
   {% include book-outline.html %}
+</section>
+<section id="praise" class="gray-section gray-gradient">
+  <div class="container">
+    <h2>Praise for the book</h2>
+    {% include expandable-list.html items=site.data.praise label="endorsements" row="endorsement.html" %}
+  </div>
+</section>
+<section id="courses">
+  {% include courses.html %}
 </section>
 <section id="reviews" class="gray-section gray-gradient">
   {% include reviews.html %}

@@ -1,0 +1,116 @@
+.book-entry {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 24px;
+  padding: 20px 0;
+  line-height: 1.5;
+  border-bottom: 1px solid #ddd;
+}
+
+.book-entry img,
+.book-entry .entry-icon {
+  width: 100%;
+  height: 64px;
+  object-fit: contain;
+  text-align: center;
+  font-size: 40px;
+  line-height: 64px;
+}
+
+.book-entry > a {
+  grid-column: 3;
+  white-space: nowrap;
+}
+
+.book-entry h3 {
+  color: #333;
+  margin: 0;
+  font: bold 18px/1.35 Montserrat, sans-serif;
+}
+
+.book-entry p {
+  margin: 6px 0;
+}
+
+.review-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 16px;
+}
+
+.rating-star {
+  color: #eaa000;
+  font-size: 21px;
+}
+
+.more-entries summary {
+  cursor: pointer;
+  list-style: none;
+  color: #287e18;
+  padding: 16px 0;
+}
+
+.more-entries summary::-webkit-details-marker,
+.more-entries:not([open]) .collapse-label,
+.more-entries[open] .expand-label {
+  display: none;
+}
+
+.more-entries summary:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .book-entry {
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .book-entry img,
+  .book-entry .entry-icon {
+    height: 48px;
+    line-height: 48px;
+    align-self: start;
+  }
+
+  .book-entry > a {
+    grid-column: 2;
+  }
+}
+
+#praise, #courses, #reviews {
+  padding: 80px 0;
+  font-size: 16px;
+}
+
+#courses {
+  border-top: 1px solid #ddd;
+}
+
+.book-entry h3 a {
+  color: inherit;
+}
+
+.book-entry .fa-youtube-play {
+  color: #e00;
+}
+
+@media (min-width: 768px) {
+  .dynamic-nav .navbar .container {
+    max-width: 960px;
+  }
+
+  .dynamic-nav .navbar-right {
+    margin-right: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .dynamic-nav .navbar-right li a {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}

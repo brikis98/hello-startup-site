@@ -1,0 +1,24 @@
+{% assign review = include.item %}
+<article class="book-entry">
+  {% if review.image %}
+    <img src="/images/{{ review.image }}" alt="" loading="lazy">
+  {% else %}
+    <span class="entry-icon fa fa-{{ review.icon }}" aria-hidden="true"></span>
+  {% endif %}
+  <div>
+    <div class="review-heading">
+      <h3>{{ review.title | escape }}</h3>
+      {% if review.rating %}
+        <span><span class="rating-star" aria-hidden="true">★</span> {{ review.rating }} / 5{% if review.archived %} (archived){% endif %}</span>
+      {% endif %}
+    </div>
+    {% if review.quote %}<p><em>“{{ review.quote | escape }}”</em></p>{% endif %}
+    {% if review.article %}<p>{{ review.article | escape }}</p>{% endif %}
+    {{ review.author | escape }}
+    {% if review.link %}
+      {% if review.author %} · {% endif %}
+      <a class="tracked" data-trk="{{ review.id }}" href="{{ review.url | escape }}" target="_blank" rel="noopener">{{ review.link }}&nbsp;↗</a>
+    {% endif %}
+    {% if review.video %} · <a href="{{ review.video }}" target="_blank" rel="noopener">Watch video&nbsp;↗</a>{% endif %}
+  </div>
+</article>

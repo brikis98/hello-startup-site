@@ -1,10 +1,8 @@
-FROM ruby:2.4.2
+FROM ruby:3.3.8
 MAINTAINER Yevgeniy Brikman <jim@ybrikman.com>
 
 RUN DEBIAN_FRONTEND=noninteractive apt-get update && \
-    apt-get install -y curl ca-certificates jq && \
-    curl -sL https://deb.nodesource.com/setup_8.x | bash - && \
-    apt-get install -y nodejs && \
+    apt-get install -y curl ca-certificates jq nodejs npm && \
     rm -rf /var/lib/apt/lists/*
 
 # Install grunt

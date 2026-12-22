@@ -1,0 +1,10 @@
+{% assign endorsement = include.item %}
+<article class="book-entry">
+  <img src="/images/{{ endorsement.image }}" alt="" loading="lazy">
+  <div>
+    <h3>
+      <a href="{{ endorsement.url | escape }}" target="_blank" rel="noopener" class="tracked" data-trk="{{ endorsement.id }}">{{ endorsement.title | escape }}</a>
+    </h3>
+    <p>{{ endorsement.description }}</p>
+  </div>
+</article>
