@@ -36,6 +36,8 @@ categories:
       - name: "CNN Money Cost of Living Calculator"
         url: "http://money.cnn.com/calculator/pf/cost-of-living/"
         image: "cnn-money-cost-of-living.jpg"
+      - name: "Second Summit: compare a salary across US metro areas"
+        url: "https://secondsummit.ai/jobs-data/paycheck/"
   - id: "salary-formulas"
     name: "Salary Formulas"
     sites:
